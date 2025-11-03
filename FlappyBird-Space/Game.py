@@ -61,7 +61,7 @@ space_x=700
 space_y=0
 t_width=70
 t_height=randint(0,350)
-space1=150
+space1=250
 limit=200
 tunnel_vel=0
 score=0
@@ -146,7 +146,7 @@ def playagain():
     space_y=0
     t_width=70
     t_height=randint(0,350)
-    space1=150
+    space1=250
     limit=200
     tunnel_vel=0
     score=0
@@ -176,11 +176,11 @@ while not done:
             done=True
         if event.type==pygame.KEYDOWN:
             if event.key==pygame.K_SPACE:
-                birdy_vel=-3
-                tunnel_vel=1
+                birdy_vel=-2.5
+                tunnel_vel=0.6
         if event.type==pygame.KEYUP:
             if event.key==pygame.K_SPACE:
-                birdy_vel=1
+                birdy_vel=0.7
                   
 
     bird(x,y)
